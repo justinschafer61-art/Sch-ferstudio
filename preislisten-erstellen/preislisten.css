@@ -1,0 +1,30 @@
+.print-page{--line:#d5d5d5;background:#f6f6f6;color:#181818}
+.skip-print{position:absolute;left:1rem;top:1rem;z-index:5;transform:translateY(-200%);background:#fff;padding:.6rem 1rem}
+.skip-print:focus{transform:translateY(0)}
+.print-hero{display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(28px,6vw,92px);align-items:center;padding:clamp(44px,8vw,108px) 0}
+.print-hero h1{font-size:clamp(42px,6.6vw,96px);margin:14px 0 24px;line-height:1.01}
+.print-lead{font-size:clamp(16px,1.9vw,20px);color:#545454;max-width:48ch;margin-bottom:26px}
+.print-note{margin:12px 0 0;color:#575757;font-size:13px}
+.print-block{padding:42px 0 54px;border-top:1px solid var(--line)}
+.print-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:26px}
+.print-benefits h3{margin:0 0 10px;font-size:23px}.print-benefits p,.print-faq p,.print-end p{color:#545454}
+.print-faq details{border-bottom:1px solid var(--line);padding:15px 0;max-width:740px}.print-faq details:first-of-type{margin-top:20px}.print-faq summary{font-weight:600;cursor:pointer}.print-faq details p{margin:8px 0 1px}
+.print-end h2{margin-bottom:13px}
+@media(max-width:800px){.print-hero,.print-benefits{grid-template-columns:1fr}.print-benefits{gap:10px}.print-brief{max-width:590px}.print-block{padding:35px 0}}
+@media(max-width:390px){.print-hero h1{font-size:39px}}
+
+.print-page .header .logo img,.print-page .print-footer-logo img{filter:invert(1)}
+.print-page .menu-head .logo img{filter:none}
+.print-page main{padding-top:112px}
+.print-page a[aria-current="page"] strong,.print-page .menu-content a[aria-current="page"]{text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:580px){.print-page main{padding-top:90px}}
+
+.print-brief{background:#e8e8e6;border:1px solid #dededb;border-radius:12px;padding:clamp(22px,4vw,47px)}
+.print-brief h2{font-size:clamp(27px,3.8vw,48px);margin:12px 0 16px}
+.print-brief>p:not(.kicker),.print-usecases{color:#515151}
+.print-brief ul{list-style:none;padding:0;margin:20px 0}
+.print-brief li{border-top:1px solid #cfcfcb;padding:10px 0;line-height:1.55}
+.print-brief .print-brief-note{margin-bottom:0;font-size:13px;font-weight:600}
+.print-usecases{margin:14px 0 0;max-width:65ch}
+
+.print-contact-actions{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
